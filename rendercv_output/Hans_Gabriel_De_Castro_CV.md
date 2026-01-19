@@ -3,7 +3,7 @@
 - Phone: +63 961 818 5819
 - Email: [hansdecastro@gmail.com](mailto:hansdecastro@gmail.com)
 - Location: Malabon City, Metro Manila, Philippines
-- LinkedIn: [hans-gabriel-de-castro-a1274a252](https://linkedin.com/in/hans-gabriel-de-castro-a1274a252)
+- LinkedIn: [hans-gabriel-de-castro](https://linkedin.com/in/hans-gabriel-de-castro)
 - GitHub: [vinocastello](https://github.com/vinocastello)
 
 

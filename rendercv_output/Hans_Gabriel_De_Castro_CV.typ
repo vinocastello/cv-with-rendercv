@@ -5,7 +5,7 @@
 #show: rendercv.with(
   name: "Hans Gabriel De Castro",
   footer: context { [#emph[Hans Gabriel De Castro -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Dec 2025] ],
+  top-note: [ #emph[Last updated in Jan 2026] ],
   locale-catalog-language: "en",
   page-size: "us-letter",
   page-top-margin: 0.7in,
@@ -76,9 +76,9 @@
   entries-highlights-space-between-items: 0cm,
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
-    year: 2025,
-    month: 12,
-    day: 10,
+    year: 2026,
+    month: 1,
+    day: 19,
   ),
 )
 
@@ -89,7 +89,7 @@
   [Malabon City, Metro Manila, Philippines],
   [#link("mailto:hansdecastro@gmail.com", icon: false, if-underline: false, if-color: false)[hansdecastro\@gmail.com]],
   [#link("tel:+63-961-818-5819", icon: false, if-underline: false, if-color: false)[0961 818 5819]],
-  [#link("https://linkedin.com/in/hans-gabriel-de-castro-a1274a252", icon: false, if-underline: false, if-color: false)[linkedin.com\/in\/hans-gabriel-de-castro-a1274a252]],
+  [#link("https://linkedin.com/in/hans-gabriel-de-castro", icon: false, if-underline: false, if-color: false)[linkedin.com\/in\/hans-gabriel-de-castro]],
   [#link("https://github.com/vinocastello", icon: false, if-underline: false, if-color: false)[github.com\/vinocastello]],
 )
 

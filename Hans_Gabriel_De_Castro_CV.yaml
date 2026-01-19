@@ -8,7 +8,7 @@ cv:
   phone: +63 961 818 5819
   social_networks:
     - network: LinkedIn
-      username: hans-gabriel-de-castro-a1274a252
+      username: hans-gabriel-de-castro
     - network: GitHub
       username: vinocastello
   custom_connections:
@@ -278,7 +278,7 @@ locale:
   #   - November
   #   - December
 settings:
-  current_date: '2025-12-10'
+  current_date: '2026-01-19'
   render_command:
     design:
     locale:
